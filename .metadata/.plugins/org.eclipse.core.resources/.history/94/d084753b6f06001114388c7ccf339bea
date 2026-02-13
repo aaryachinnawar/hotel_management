@@ -1,0 +1,5 @@
+package com.hotel.management.config;
+
+public class CustomUserDetailsService {
+
+}

@@ -1,0 +1,34 @@
+package com.hotel.management.dto;
+
+import java.time.LocalDate;
+
+public class BookingDTO {
+
+    private Long id;
+    private UserDTO user;
+    private RoomDTO room;
+    private LocalDate checkInDate;
+    private LocalDate checkOutDate;
+    private double totalAmount;
+    private String status;
+
+    public BookingDTO(Long id, UserDTO user, RoomDTO room,
+                      LocalDate checkInDate, LocalDate checkOutDate,
+                      double totalAmount, String status) {
+        this.id = id;
+        this.user = user;
+        this.room = room;
+        this.checkInDate = checkInDate;
+        this.checkOutDate = checkOutDate;
+        this.totalAmount = totalAmount;
+        this.status = status;
+    }
+
+    public Long getId() { return id; }
+    public UserDTO getUser() { return user; }
+    public RoomDTO getRoom() { return room; }
+    public LocalDate getCheckInDate() { return checkInDate; }
+    public LocalDate getCheckOutDate() { return checkOutDate; }
+    public double getTotalAmount() { return totalAmount; }
+    public String getStatus() { return status; }
+}
